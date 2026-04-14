@@ -2,17 +2,28 @@
 __pycache__/
 *.pyc
 
-# Streamlit cache
+# Streamlit
 .streamlit/
 
-# Embeddings (too large for GitHub)
-embeddings/*.npy
+# Embeddings (feature vectors, indexes)
+embeddings/
+*.npy
+*.pkl
+*.faiss
 
-# Dataset (VERY IMPORTANT)
+# Dataset (never commit large datasets)
 data/
+
+# Temporary images (Streamlit uploads)
+temp.*
+query.*
+uploads/
 
 # OS files
 .DS_Store
 
-# Jupyter
+# Jupyter Notebook
 .ipynb_checkpoints/
+
+# IDE
+.vscode/
